@@ -1,0 +1,16 @@
+{
+  "name": "todo-paradigmas",
+  "version": "2.0.0",
+  "description": "Lista de tareas integrando programación estructurada, orientada a objetos, funcional y lógica (TypeScript).",
+  "private": true,
+  "main": "dist/cli.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/cli.js",
+    "test": "tsc -p tsconfig.json && node dist/pruebas.js"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.3",
+    "typescript": "^6.0.3"
+  }
+}
